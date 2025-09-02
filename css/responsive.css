@@ -1,0 +1,82 @@
+/* Media Queries para Responsividade */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .menu-icon {
+        display: block;
+        position: absolute;
+        top: 15px;
+        right: 15px;
+    }
+    
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        margin-top: 15px;
+    }
+    
+    .nav-links li {
+        margin: 8px 0;
+    }
+    
+    .menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+    
+    .hero {
+        padding: 80px 0 40px;
+    }
+    
+    .hero h1 {
+        font-size: 1.5rem;
+    }
+    
+    section {
+        padding: 30px 0;
+    }
+    
+    .about-content, 
+    .contact-container,
+    .footer-content {
+        flex-direction: column;
+    }
+    
+    .services-grid,
+    .testimonial-grid,
+    .benefits-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .service-card,
+    .testimonial-card {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 1.4rem;
+    }
+    
+    .btn {
+        padding: 8px 16px;
+    }
+    
+    .logo {
+        font-size: 1.1rem;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-section {
+        text-align: center;
+    }
+}
